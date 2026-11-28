@@ -1,13 +1,58 @@
 {
-  "source_run": "46163965762",
-  "verified_at": "2026-11-28T16:14:35.391791+00:00",
-  "videos": [],
+  "source_run": "46196957140",
+  "verified_at": "2026-11-28T22:49:41.031301+00:00",
+  "videos": [
+    {
+      "index": 3,
+      "video_id": "vwdoVQUiioM",
+      "youtube_url": "https://youtu.be/vwdoVQUiioM",
+      "title": "Halk TV’ye Yönelik Geniş Operasyon: 9 Kişi Tutuklandı",
+      "narration": "Halk TVye dokunan operasyonla 9 kişi tutuklandı İstanbul Başsavcılığı Halk TVye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi Global Haber kanalına abone ol",
+      "publish_at": "2026-11-29T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-29T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 28.3,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/vwdoVQUiioM.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
-  "complete": true,
-  "generation_errors": [],
-  "target_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
+  "complete": false,
+  "generation_errors": [
+    {
+      "index": 1,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: coast high tide flooding"
+    },
+    {
+      "index": 2,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: satellite mapping sinking"
+    },
+    {
+      "source": "Makkah Pact: Pakistan, Saudi Arabia and Türkiye Strengthen Strategic Partnership for Regional Peace and Security - Daily Independent",
+      "stage": "generation",
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
+    }
+  ],
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
