@@ -90,7 +90,51 @@
       "hook_style": "direct_change",
       "generation_mode": "prompt_first_v1",
       "script": "Sentinel 1 uyduları Afrika şehirlerinin çöküşünü ölçtü Avrupa Uzay Ajansının Sentinel 1 uyduları 20 Afrika kıyı şehrinin yer hareketlerini milimetre hassasiyetle haritaladı Çalışma Lagos ve İskenderiye gibi şehirlerin IPCCnin 2021 tahminlerinden çok daha hızlı alçalmakta olduğunu ve aşırı yeraltı suyu çekiminin bu çöküşe katkı sağladığını gösterdi Global Haber kanalına abone ol",
-      "scheduled_slot": "23:00"
+      "scheduled_slot": "19:00"
+    },
+    {
+      "title": "Halk TV’ye Yönelik Geniş Operasyon: 9 Kişi Tutuklandı",
+      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_name": "BBC",
+      "query": "BBC World",
+      "published_at": "2026-11-28T07:13:45+03:00",
+      "fingerprint": "19f7a3e0c9dd457be63d76d8aed4e5ad47daa41f",
+      "direct_source": true,
+      "viral_score": 15.45,
+      "topic_bucket": "politics_diplomacy",
+      "resolved_url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "source_headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "source_modified_at": "",
+      "source_checked_at": "2026-11-28T22:42:00.501944+00:00",
+      "article_score": 122,
+      "article_text": "Turkish authorities have \"destroyed\" one of the country's most-watched news channels, its London-based owner has told the BBC Speaking to the BBC's Newshour, Cafer Mahiroğlu said that nine people connected to Halk TV were arrested this week on charges including money laundering, bribery and spreading misleading information Mahiroğlu said that several of his family members were among those arrested when the pro-opposition channel was taken into government control last month, adding that the allegations against him and Halk TV are \"completely wrong\" The Istanbul Chief Public Prosecutor' Office said that two former news anchors of the channel were among the most recent group of people detained In a statement, prosecutors accused the anchors of producing \"false reports\" in exchange for money Authorities have also issued an arrest warrant for the channel's news coordinator Kürşad Oğuz who is \"abroad\", the statement said, without specifying where Mahiroğlu told the BBC that he could be sent to prison if he tried to return to Turkey \"[The government] wants to be in control of the whole media... I'm more worried about my country and my democracy than my channel,\" he said The headquarters of Halk TV was raided by Turkish authorities last month, halting the channel's live broadcasts, the latest in a series of crackdowns on news sources deemed to be critical of Turkish President Tayyip Erdoğan and his administration The government subsequently appointed a new administrator to run the channel Erdoğan's government controls much of the country's media, which ranks among the worst globally for press freedom, external, though the government insists that it does not detain media workers for carrying out journalistic activities However, the president has scaled up a crackdown on dissent since his narrow victory in the 2023 presidential election Earlier this month, authorities took control of pro-opposition network Sozcu TV Erdoğan's main challenger, mayor of Istanbul Ekrem Imamoğlu, has been jailed on corruption charges and for violating election laws, which he and his party have fiercely denied Hundreds of Imamoğlu's supporters have faced similar accusations, while the government has also imprisoned other campaigners, lawyers and comedians Stand-up comic held for jokes about Erdoğan and Islam in Turkey crackdown Fierce protests in Turkey after Erdogan rival jailed",
+      "model_source_context": "Turkish authorities have \"destroyed\" one of the country's most-watched news channels, its London-based owner has told the BBC Speaking to the BBC's Newshour, Cafer Mahiroğlu said that nine people connected to Halk TV were arrested this week on charges including money laundering, bribery and spreading misleading information Mahiroğlu said that several of his family members were among those arrested when the pro-opposition channel was taken into government control last month, adding that the allegations against him and Halk TV are \"completely wrong\" The Istanbul Chief Public Prosecutor' Office said that two former news anchors of the channel were among the most recent group of people detained In a statement, prosecutors accused the anchors of producing \"false reports\" in exchange for money Authorities have also issued an arrest warrant for the channel's news coordinator Kürşad Oğuz who is \"abroad\", the statement said, without specifying where Mahiroğlu told the BBC that he could be sent to prison if he tried to return to Turkey \"[The government] wants to be in control of the whole media... I'm more worried about my country and my democracy than my channel,\" he said The headquarters of Halk TV was raided by Turkish authorities last month, halting the channel's live broadcasts, the latest in a series of crackdowns on news sources deemed to be critical of Turkish President Tayyip Erdoğan and his administration The government subsequently appointed a new administrator to run the channel Erdoğan's government controls much of the country's media, which ranks among the worst globally for press freedom, external, though the government insists that it does not detain media workers for carrying out journalistic activities However, the president has scaled up a crackdown on dissent since his narrow victory in the 2023 presidential election Earlier this month, authorities took control of pro-opposition network Sozcu TV Erdoğan's main challenger, mayor of Istanbul Ekrem Imamoğlu, has been jailed on corruption charges and for violating election laws, which he and his party have fiercely denied Hundreds of Imamoğlu's supporters have faced similar accusations, while the government has also imprisoned other campaigners, lawyers and comedians Stand-up comic held for jokes about Erdoğan and Islam in Turkey crackdown Fierce protests in Turkey after Erdogan rival jailed",
+      "shorts_hook": "Halk TV’ye dokunan operasyonla 9 kişi tutuklandı",
+      "quality_hook": "Halk TV’ye dokunan operasyonla 9 kişi tutuklandı",
+      "quality_narration": "İstanbul Başsavcılığı, Halk TV’ye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama, rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu. Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı, haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi.",
+      "quality_cta": "Global Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "İstanbul Başsavcılığı, Halk TV’ye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama, rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu.",
+        "Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı, haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi."
+      ],
+      "youtube_description": "Halk TV’ye yönelik bu geniş operasyon medyada özgürlük endişelerini artırıyor. Sizce bu tutuklamalar Türkiye’de basın özgürlüğünü nasıl etkiler?",
+      "visual_query": "tv building raid",
+      "spoken_text": "Halk TVye dokunan operasyonla 9 kişi tutuklandı İstanbul Başsavcılığı Halk TVye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi Global Haber kanalına abone ol",
+      "tts_text": "Halk TVye dokunan operasyonla 9 kişi tutuklandı. İstanbul Başsavcılığı Halk TVye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu. Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi. Global Haber kanalına abone ol.",
+      "youtube_tags": [
+        "Halk TV",
+        "Türkiye medyası",
+        "basın özgürlüğü",
+        "tutuklama",
+        "Erdoğan"
+      ],
+      "youtube_hashtags": "#shorts #medya #basın",
+      "audience_bucket": "other",
+      "hook_style": "direct_change",
+      "generation_mode": "prompt_first_v1",
+      "script": "Halk TVye dokunan operasyonla 9 kişi tutuklandı İstanbul Başsavcılığı Halk TVye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi Global Haber kanalına abone ol"
     }
   ]
 }
