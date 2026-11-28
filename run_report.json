@@ -31,7 +31,8 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-11-28T22:42:00.501944+00:00",
       "source_modified_at": "",
-      "run_id": "46196957140"
+      "run_id": "46196957140",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [
@@ -44,6 +45,11 @@
       "index": 2,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: satellite mapping sinking"
+    },
+    {
+      "source": "Makkah Pact: Pakistan, Saudi Arabia and Türkiye Strengthen Strategic Partnership for Regional Peace and Security - Daily Independent",
+      "stage": "generation",
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
     }
   ],
   "daily_existing_count": 0
