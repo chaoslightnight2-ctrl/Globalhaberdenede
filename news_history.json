@@ -7522,7 +7522,8 @@
       "resolved_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHVxbUcxS0M5eEtCUEVJbUppbmw1cmE0MHZlUTZQbzFCTDVsVzNQMXBQb0lIZTFYVWFWX2UwR3YyRHRqMU1STXB3RUxocmRIcDhqcGJhVmRod0d3MlV4YmdyendpVXZxNFZhZTl5cVZPeGpFZERMMHpzdUdwMzFuYXA3aTFNZTg3alYxMU5FMXVpWVNUVS1jTnQ3VGwtVk9OV2VFelhmNlBmVFFjNGxlbXRGUHc?oc=5&hl=tr&gl=TR&ceid=TR:tr",
       "source_modified_at": "",
       "audience_bucket": "daily_life",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
