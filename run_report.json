@@ -31,7 +31,8 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-11-29T01:57:41.291589+00:00",
       "source_modified_at": "",
-      "run_id": "46213436593"
+      "run_id": "46213436593",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [
@@ -44,6 +45,11 @@
       "index": 2,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: satellite mapping sinking"
+    },
+    {
+      "source": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "stage": "generation",
+      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
   "daily_existing_count": 1

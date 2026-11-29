@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-29T01:31:04.754479+03:00",
+  "generated_at": "2026-11-29T04:56:54.994311+03:00",
   "videos": [
     {
-      "video_id": "vwdoVQUiioM",
-      "youtube_url": "https://youtu.be/vwdoVQUiioM",
-      "publish_at_local": "2026-11-29T19:00:00+03:00",
-      "publish_at_utc": "2026-11-29T16:00:00Z",
+      "video_id": "RnM7WjXLOus",
+      "youtube_url": "https://youtu.be/RnM7WjXLOus",
+      "publish_at_local": "2026-11-29T21:00:00+03:00",
+      "publish_at_utc": "2026-11-29T18:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
       "index": 3,
-      "title": "Halk TV’ye Yönelik Geniş Operasyon: 9 Kişi Tutuklandı",
-      "narration": "Halk TVye dokunan operasyonla 9 kişi tutuklandı İstanbul Başsavcılığı Halk TVye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi Global Haber kanalına abone ol",
-      "description": "Halk TV’ye yönelik bu geniş operasyon medyada özgürlük endişelerini artırıyor. Sizce bu tutuklamalar Türkiye’de basın özgürlüğünü nasıl etkiler?",
-      "visual_query": "tv building raid",
+      "title": "Pakistan, Suudi Arab. ve Türkiye Makkah Paktı imzaladı",
+      "narration": "Makkah Paktı imzalandı Üç Müslüman ülke iş birliğini güçlendiriyor Pakistan Suudi Arabistan ve Türkiye Makkah Paktını imzalayarak bölgesel barış ve güvenliği pekiştirdi Anlaşma Pakistanın savunma deneyimini Suudi Arabistanın ekonomik kaynaklarını ve Türkiyenin savunma teknolojisini birleştiriyor Pakt Filistin halkının haklarını desteklemeyi ve ortak danışma mekanizmalarıyla somut adımlar atmayı öngörüyor Global Haber kanalına abone ol",
+      "description": "Pakistan, Suudi Arabistan ve Türkiye, Makkah Paktı ile bölgesel istikrarı artırmayı hedefliyor. Sizce bu iş birliği bölgedeki güvenliği nasıl etkiler?",
+      "visual_query": "leaders signing pact",
       "tags": [
-        "Halk TV",
-        "Türkiye medyası",
-        "basın özgürlüğü",
-        "tutuklama",
-        "Erdoğan"
+        "Makkah Paktı",
+        "Pakistan",
+        "Suudi Arabistan",
+        "Türkiye",
+        "bölgesel güvenlik"
       ],
       "video_path": "output/short_3.mp4",
-      "source_headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "source_headline": "Makkah Pact: Pakistan, Saudi Arabia and Türkiye Strengthen Strategic Partnership for Regional Peace and Security",
       "audience_bucket": "other",
-      "hook_style": "direct_change",
-      "source_checked_at": "2026-11-28T22:42:00.501944+00:00",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-11-29T01:57:41.291589+00:00",
       "source_modified_at": "",
-      "run_id": "46196957140",
+      "run_id": "46213436593",
       "processing_status": "readback_scope_unavailable"
     }
   ]
