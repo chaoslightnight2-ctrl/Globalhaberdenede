@@ -1,19 +1,19 @@
 {
-  "source_run": "46196957140",
-  "verified_at": "2026-11-28T22:49:41.031301+00:00",
+  "source_run": "46213436593",
+  "verified_at": "2026-11-29T02:13:41.019327+00:00",
   "videos": [
     {
       "index": 3,
-      "video_id": "vwdoVQUiioM",
-      "youtube_url": "https://youtu.be/vwdoVQUiioM",
-      "title": "Halk TV’ye Yönelik Geniş Operasyon: 9 Kişi Tutuklandı",
-      "narration": "Halk TVye dokunan operasyonla 9 kişi tutuklandı İstanbul Başsavcılığı Halk TVye bağlı dokuz kişinin tutuklandığını ve suçlamaların kara para aklama rüşvet ve yanıltıcı bilgi yayma olduğunu duyurdu Kanala ait iki eski haber sunucusu da aynı grup içinde gözaltına alındı haber koordinatörü Kürşad Oğuz ise yurt dışında olduğu belirtilerek tutuklama kararı verildi Global Haber kanalına abone ol",
-      "publish_at": "2026-11-29T16:00:00Z",
+      "video_id": "RnM7WjXLOus",
+      "youtube_url": "https://youtu.be/RnM7WjXLOus",
+      "title": "Pakistan, Suudi Arab. ve Türkiye Makkah Paktı imzaladı",
+      "narration": "Makkah Paktı imzalandı Üç Müslüman ülke iş birliğini güçlendiriyor Pakistan Suudi Arabistan ve Türkiye Makkah Paktını imzalayarak bölgesel barış ve güvenliği pekiştirdi Anlaşma Pakistanın savunma deneyimini Suudi Arabistanın ekonomik kaynaklarını ve Türkiyenin savunma teknolojisini birleştiriyor Pakt Filistin halkının haklarını desteklemeyi ve ortak danışma mekanizmalarıyla somut adımlar atmayı öngörüyor Global Haber kanalına abone ol",
+      "publish_at": "2026-11-29T18:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-11-29T16:00:00Z",
+        "publishAt": "2026-11-29T18:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,12 +23,12 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 28.3,
+        "duration": 32.266667,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/vwdoVQUiioM.jpg"
+      "preview": "maintenance/previews/RnM7WjXLOus.jpg"
     }
   ],
   "errors": [],
@@ -47,12 +47,12 @@
       "error": "No described asset matches scene 0: satellite mapping sinking"
     },
     {
-      "source": "Makkah Pact: Pakistan, Saudi Arabia and Türkiye Strengthen Strategic Partnership for Regional Peace and Security - Daily Independent",
+      "source": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
       "stage": "generation",
-      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
+      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
   "accepted_complete": false
 }
