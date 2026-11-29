@@ -1,19 +1,19 @@
 {
-  "source_run": "46213436593",
-  "verified_at": "2026-11-29T02:13:41.019327+00:00",
+  "source_run": "46283295698",
+  "verified_at": "2026-11-29T16:30:52.610652+00:00",
   "videos": [
     {
       "index": 3,
-      "video_id": "RnM7WjXLOus",
-      "youtube_url": "https://youtu.be/RnM7WjXLOus",
-      "title": "Pakistan, Suudi Arab. ve Türkiye Makkah Paktı imzaladı",
-      "narration": "Makkah Paktı imzalandı Üç Müslüman ülke iş birliğini güçlendiriyor Pakistan Suudi Arabistan ve Türkiye Makkah Paktını imzalayarak bölgesel barış ve güvenliği pekiştirdi Anlaşma Pakistanın savunma deneyimini Suudi Arabistanın ekonomik kaynaklarını ve Türkiyenin savunma teknolojisini birleştiriyor Pakt Filistin halkının haklarını desteklemeyi ve ortak danışma mekanizmalarıyla somut adımlar atmayı öngörüyor Global Haber kanalına abone ol",
-      "publish_at": "2026-11-29T18:00:00Z",
+      "video_id": "Kq3ECwtyClw",
+      "youtube_url": "https://youtu.be/Kq3ECwtyClw",
+      "title": "UN Gıda Ajansları 16 Bölgedeki Açlık Riskini Uyardı",
+      "narration": "16 bölgedeki açlık riski artıyor 49 milyon kişi tehlikede Birleşmiş Milletler gıda ajansları önümüzdeki altı ay içinde 16 Afrika ağırlıklı bölgedeki açlık riskinin artacağını uyardı Sudan Güney Sudan Somali kuzey Nijerya ve Yemen gibi ülkelerde çatışma ve şiddet açlıkta en büyük etken olarak belirlendi El Ninonun etkisiyle 2027 sonuna kadar 49 milyon kişi daha akut gıda güvensizliğine sürüklenebilir ve FAO WFP planı 125 milyon dolar finansman açığıyla karşı karşıya Global Haber kanalına abone ol",
+      "publish_at": "2026-11-29T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-11-29T18:00:00Z",
+        "publishAt": "2026-11-29T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,12 +23,12 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 32.266667,
+        "duration": 39.533333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/RnM7WjXLOus.jpg"
+      "preview": "maintenance/previews/Kq3ECwtyClw.jpg"
     }
   ],
   "errors": [],
@@ -45,14 +45,9 @@
       "index": 2,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: satellite mapping sinking"
-    },
-    {
-      "source": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "stage": "generation",
-      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
-  "target_count": 2,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
