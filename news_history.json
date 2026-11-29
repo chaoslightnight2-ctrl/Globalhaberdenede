@@ -7501,6 +7501,28 @@
       "audience_bucket": "other",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "UN Gıda Ajansları 16 Bölgedeki Açlık Riskini Uyardı",
+      "summary": "UN food agencies warn of worsening hunger across 16 global hotspots Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHVxbUcxS0M5eEtCUEVJbUppbmw1cmE0MHZlUTZQbzFCTDVsVzNQMXBQb0lIZTFYVWFWX2UwR3YyRHRqMU1STXB3RUxocmRIcDhqcGJhVmRod0d3MlV4YmdyendpVXZxNFZhZTl5cVZPeGpFZERMMHpzdUdwMzFuYXA3aTFNZTg3alYxMU5FMXVpWVNUVS1jTnQ3VGwtVk9OV2VFelhmNlBmVFFjNGxlbXRGUHc?oc=5",
+      "source": "Google News RSS",
+      "published_at": "2026-11-28T08:04:19+03:00",
+      "fingerprint": "07eac13524d11bdda8c7a42289c5d6047557dbc6",
+      "viral_score": 3.0,
+      "scheduled_slot": "23:00",
+      "youtube_url": "https://youtu.be/Kq3ECwtyClw",
+      "processed_at": "2026-11-29T19:30:06.375181+03:00",
+      "video_id": "Kq3ECwtyClw",
+      "publish_at_local": "2026-11-29T23:00:00+03:00",
+      "publish_at_utc": "2026-11-29T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "UN food agencies warn of worsening hunger across 16 global hotspots",
+      "resolved_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHVxbUcxS0M5eEtCUEVJbUppbmw1cmE0MHZlUTZQbzFCTDVsVzNQMXBQb0lIZTFYVWFWX2UwR3YyRHRqMU1STXB3RUxocmRIcDhqcGJhVmRod0d3MlV4YmdyendpVXZxNFZhZTl5cVZPeGpFZERMMHpzdUdwMzFuYXA3aTFNZTg3alYxMU5FMXVpWVNUVS1jTnQ3VGwtVk9OV2VFelhmNlBmVFFjNGxlbXRGUHc?oc=5&hl=tr&gl=TR&ceid=TR:tr",
+      "source_modified_at": "",
+      "audience_bucket": "daily_life",
+      "hook_style": "direct_change"
     }
   ]
 }

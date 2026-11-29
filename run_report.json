@@ -1,38 +1,37 @@
 {
-  "run_id": "46213436593",
-  "generated_at": "2026-11-29T04:56:54.994311+03:00",
-  "target_count": 2,
+  "run_id": "46283295698",
+  "generated_at": "2026-11-29T19:19:39.466379+03:00",
+  "target_count": 1,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
   "videos": [
     {
-      "video_id": "RnM7WjXLOus",
-      "youtube_url": "https://youtu.be/RnM7WjXLOus",
-      "publish_at_local": "2026-11-29T21:00:00+03:00",
-      "publish_at_utc": "2026-11-29T18:00:00Z",
+      "video_id": "Kq3ECwtyClw",
+      "youtube_url": "https://youtu.be/Kq3ECwtyClw",
+      "publish_at_local": "2026-11-29T23:00:00+03:00",
+      "publish_at_utc": "2026-11-29T20:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
       "index": 3,
-      "title": "Pakistan, Suudi Arab. ve Türkiye Makkah Paktı imzaladı",
-      "narration": "Makkah Paktı imzalandı Üç Müslüman ülke iş birliğini güçlendiriyor Pakistan Suudi Arabistan ve Türkiye Makkah Paktını imzalayarak bölgesel barış ve güvenliği pekiştirdi Anlaşma Pakistanın savunma deneyimini Suudi Arabistanın ekonomik kaynaklarını ve Türkiyenin savunma teknolojisini birleştiriyor Pakt Filistin halkının haklarını desteklemeyi ve ortak danışma mekanizmalarıyla somut adımlar atmayı öngörüyor Global Haber kanalına abone ol",
-      "description": "Pakistan, Suudi Arabistan ve Türkiye, Makkah Paktı ile bölgesel istikrarı artırmayı hedefliyor. Sizce bu iş birliği bölgedeki güvenliği nasıl etkiler?",
-      "visual_query": "leaders signing pact",
+      "title": "UN Gıda Ajansları 16 Bölgedeki Açlık Riskini Uyardı",
+      "narration": "16 bölgedeki açlık riski artıyor 49 milyon kişi tehlikede Birleşmiş Milletler gıda ajansları önümüzdeki altı ay içinde 16 Afrika ağırlıklı bölgedeki açlık riskinin artacağını uyardı Sudan Güney Sudan Somali kuzey Nijerya ve Yemen gibi ülkelerde çatışma ve şiddet açlıkta en büyük etken olarak belirlendi El Ninonun etkisiyle 2027 sonuna kadar 49 milyon kişi daha akut gıda güvensizliğine sürüklenebilir ve FAO WFP planı 125 milyon dolar finansman açığıyla karşı karşıya Global Haber kanalına abone ol",
+      "description": "UN'un 16 acil bölgedeki açlık uyarısı, çatışma ve El Nino'nun etkisini vurguluyor. Sizce uluslararası topluluk bu krizi nasıl çözebilir?",
+      "visual_query": "food agencies warning",
       "tags": [
-        "Makkah Paktı",
-        "Pakistan",
-        "Suudi Arabistan",
-        "Türkiye",
-        "bölgesel güvenlik"
+        "açlık",
+        "gıda güvenliği",
+        "UN",
+        "iklim değişikliği",
+        "insani yardım"
       ],
       "video_path": "output/short_3.mp4",
-      "source_headline": "Makkah Pact: Pakistan, Saudi Arabia and Türkiye Strengthen Strategic Partnership for Regional Peace and Security",
-      "audience_bucket": "other",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-11-29T01:57:41.291589+00:00",
+      "source_headline": "UN food agencies warn of worsening hunger across 16 global hotspots",
+      "audience_bucket": "daily_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-11-29T16:20:28.778572+00:00",
       "source_modified_at": "",
-      "run_id": "46213436593",
-      "processing_status": "readback_scope_unavailable"
+      "run_id": "46283295698"
     }
   ],
   "errors": [
@@ -45,12 +44,7 @@
       "index": 2,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: satellite mapping sinking"
-    },
-    {
-      "source": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "stage": "generation",
-      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
-  "daily_existing_count": 1
+  "daily_existing_count": 2
 }
