@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-11-30T20:20:25.688861+00:00",
       "source_modified_at": "",
+      "run_id": "46504636783",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "xEXO6_xOyqY",
+      "youtube_url": "https://youtu.be/xEXO6_xOyqY",
+      "publish_at_local": "2026-12-01T21:00:00+03:00",
+      "publish_at_utc": "2026-12-01T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 5,
+      "title": "Hubble'dan NGC 4394 Galaksisinin Yeni Görüntüsü",
+      "narration": "NGC 4394 galaksisi Hubbledan yeni görüntüsüyle göz kamaştırdı NASA ve ESA 24 Kasım 2026da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup Milky Waye benzer bir yüzey görünümü sunuyor Görsel ESA Hubble NASA E Peng D Thilker ve MAUVE HST ekibi tarafından sağlandı Global Haber kanalına abone ol",
+      "description": "NGC 4394'ün Milky Way'e benzer yapısı, galaksi oluşumunu anlamamıza ışık tutuyor. Sizce bu benzerlik evrenin yapısı hakkında ne söyleyebilir?",
+      "visual_query": "galaxy telescope image",
+      "tags": [
+        "galaksi",
+        "Hubble",
+        "NGC 4394",
+        "astronomi",
+        "Milky Way"
+      ],
+      "video_path": "output/short_5.mp4",
+      "source_headline": "Hubble Studies Galaxy Similar to Milky Way",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-11-30T20:25:06.702859+00:00",
+      "source_modified_at": "",
       "run_id": "46504636783"
     }
   ],
