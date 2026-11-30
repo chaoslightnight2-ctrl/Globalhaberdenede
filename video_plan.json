@@ -1,33 +1,4 @@
 {
-  "generated_at": "2026-11-30T03:23:15.882753+03:00",
-  "videos": [
-    {
-      "video_id": "SY8WSJZblsM",
-      "youtube_url": "https://youtu.be/SY8WSJZblsM",
-      "publish_at_local": "2026-11-30T19:00:00+03:00",
-      "publish_at_utc": "2026-11-30T16:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 4,
-      "title": "Yılın En Yoğun Seyahat Gününde ABD'de Uçuş Gecikmeleri",
-      "narration": "Yılın en yoğun seyahat gününde uçuşlar gecikti ABD genelinde San Francisco ve Austin havalimanlarında şiddetli rüzgarlar uçakların yaklaşık bir saat yerde kalmasına neden oldu Newark Liberty Uluslararası Havalimanından kalkışlar 70 dakikayı aşan gecikmeler yaşarken Floridadaki diğer havalimanları da yoğun yolcu trafiği nedeniyle gecikmelere maruz kaldı TSA Pazar günü 3 milyon yolcunun havalimanlarını geçmesini beklerken haftanın toplamında 17 virgül 6 milyon yolcunun güvenlikten geçmesi öngörülüyor Global Haber kanalına abone ol",
-      "description": "ABD'de yılın en yoğun seyahat günü, şiddetli hava koşulları ve yoğun yolcu trafiği uçuşları geciktirdi. Siz de bu tür gecikmelerle karşılaştınız mı?",
-      "visual_query": "plane delay airport",
-      "tags": [
-        "uçuş gecikmesi",
-        "ABD hava durumu",
-        "Thanksgiving seyahati",
-        "TSA yolcu sayısı",
-        "havaalanı trafiği"
-      ],
-      "video_path": "output/short_4.mp4",
-      "source_headline": "Flights delayed across US on one of busiest travel days of the year",
-      "audience_bucket": "transport_cities",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-11-30T00:29:44.579400+00:00",
-      "source_modified_at": "",
-      "run_id": "46328526810",
-      "processing_status": "readback_scope_unavailable"
-    }
-  ]
+  "generated_at": "2026-11-30T05:35:12.714003+03:00",
+  "videos": []
 }
