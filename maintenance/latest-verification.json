@@ -1,19 +1,19 @@
 {
-  "source_run": "46283295698",
-  "verified_at": "2026-11-29T16:30:52.610652+00:00",
+  "source_run": "46328526810",
+  "verified_at": "2026-11-30T00:37:49.410127+00:00",
   "videos": [
     {
-      "index": 3,
-      "video_id": "Kq3ECwtyClw",
-      "youtube_url": "https://youtu.be/Kq3ECwtyClw",
-      "title": "UN Gıda Ajansları 16 Bölgedeki Açlık Riskini Uyardı",
-      "narration": "16 bölgedeki açlık riski artıyor 49 milyon kişi tehlikede Birleşmiş Milletler gıda ajansları önümüzdeki altı ay içinde 16 Afrika ağırlıklı bölgedeki açlık riskinin artacağını uyardı Sudan Güney Sudan Somali kuzey Nijerya ve Yemen gibi ülkelerde çatışma ve şiddet açlıkta en büyük etken olarak belirlendi El Ninonun etkisiyle 2027 sonuna kadar 49 milyon kişi daha akut gıda güvensizliğine sürüklenebilir ve FAO WFP planı 125 milyon dolar finansman açığıyla karşı karşıya Global Haber kanalına abone ol",
-      "publish_at": "2026-11-29T20:00:00Z",
+      "index": 4,
+      "video_id": "SY8WSJZblsM",
+      "youtube_url": "https://youtu.be/SY8WSJZblsM",
+      "title": "Yılın En Yoğun Seyahat Gününde ABD'de Uçuş Gecikmeleri",
+      "narration": "Yılın en yoğun seyahat gününde uçuşlar gecikti ABD genelinde San Francisco ve Austin havalimanlarında şiddetli rüzgarlar uçakların yaklaşık bir saat yerde kalmasına neden oldu Newark Liberty Uluslararası Havalimanından kalkışlar 70 dakikayı aşan gecikmeler yaşarken Floridadaki diğer havalimanları da yoğun yolcu trafiği nedeniyle gecikmelere maruz kaldı TSA Pazar günü 3 milyon yolcunun havalimanlarını geçmesini beklerken haftanın toplamında 17 virgül 6 milyon yolcunun güvenlikten geçmesi öngörülüyor Global Haber kanalına abone ol",
+      "publish_at": "2026-11-30T16:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-11-29T20:00:00Z",
+        "publishAt": "2026-11-30T16:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,12 +23,12 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 39.533333,
+        "duration": 39.466667,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/Kq3ECwtyClw.jpg"
+      "preview": "maintenance/previews/SY8WSJZblsM.jpg"
     }
   ],
   "errors": [],
@@ -45,9 +45,19 @@
       "index": 2,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: satellite mapping sinking"
+    },
+    {
+      "index": 3,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: cygnus cargo launch"
+    },
+    {
+      "source": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "stage": "generation",
+      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
