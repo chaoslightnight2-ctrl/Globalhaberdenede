@@ -7524,6 +7524,28 @@
       "audience_bucket": "daily_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Yılın En Yoğun Seyahat Gününde ABD'de Uçuş Gecikmeleri",
+      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-11-30T02:33:59+03:00",
+      "fingerprint": "72c9e669e5355432e7e018fa1ae06882988aba0b",
+      "viral_score": 43.67,
+      "scheduled_slot": "19:00",
+      "youtube_url": "https://youtu.be/SY8WSJZblsM",
+      "processed_at": "2026-11-30T03:36:09.003780+03:00",
+      "video_id": "SY8WSJZblsM",
+      "publish_at_local": "2026-11-30T19:00:00+03:00",
+      "publish_at_utc": "2026-11-30T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "Flights delayed across US on one of busiest travel days of the year",
+      "resolved_url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "concrete_question"
     }
   ]
 }
