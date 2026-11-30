@@ -1,39 +1,10 @@
 {
-  "source_run": "46328526810",
-  "verified_at": "2026-11-30T00:37:49.410127+00:00",
-  "videos": [
-    {
-      "index": 4,
-      "video_id": "SY8WSJZblsM",
-      "youtube_url": "https://youtu.be/SY8WSJZblsM",
-      "title": "Yılın En Yoğun Seyahat Gününde ABD'de Uçuş Gecikmeleri",
-      "narration": "Yılın en yoğun seyahat gününde uçuşlar gecikti ABD genelinde San Francisco ve Austin havalimanlarında şiddetli rüzgarlar uçakların yaklaşık bir saat yerde kalmasına neden oldu Newark Liberty Uluslararası Havalimanından kalkışlar 70 dakikayı aşan gecikmeler yaşarken Floridadaki diğer havalimanları da yoğun yolcu trafiği nedeniyle gecikmelere maruz kaldı TSA Pazar günü 3 milyon yolcunun havalimanlarını geçmesini beklerken haftanın toplamında 17 virgül 6 milyon yolcunun güvenlikten geçmesi öngörülüyor Global Haber kanalına abone ol",
-      "publish_at": "2026-11-30T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-11-30T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 39.466667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/SY8WSJZblsM.jpg"
-    }
-  ],
+  "source_run": "46341709150",
+  "verified_at": "2026-11-30T02:37:21.774605+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
   "generation_errors": [
     {
@@ -52,12 +23,12 @@
       "error": "No described asset matches scene 0: cygnus cargo launch"
     },
     {
-      "source": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "source": "Pakistan and Turkey Pledge to Support Saudi Arabia Against Houthi Attacks Under Defense Pact - U.S. News & World Report",
       "stage": "generation",
-      "error": "visual_query 2-7 İngilizce kelime olmalı"
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
     }
   ],
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
   "accepted_complete": false
 }
