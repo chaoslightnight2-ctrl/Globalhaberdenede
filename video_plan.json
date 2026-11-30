@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-29T19:19:39.466379+03:00",
+  "generated_at": "2026-11-30T03:23:15.882753+03:00",
   "videos": [
     {
-      "video_id": "Kq3ECwtyClw",
-      "youtube_url": "https://youtu.be/Kq3ECwtyClw",
-      "publish_at_local": "2026-11-29T23:00:00+03:00",
-      "publish_at_utc": "2026-11-29T20:00:00Z",
+      "video_id": "SY8WSJZblsM",
+      "youtube_url": "https://youtu.be/SY8WSJZblsM",
+      "publish_at_local": "2026-11-30T19:00:00+03:00",
+      "publish_at_utc": "2026-11-30T16:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
-      "index": 3,
-      "title": "UN Gıda Ajansları 16 Bölgedeki Açlık Riskini Uyardı",
-      "narration": "16 bölgedeki açlık riski artıyor 49 milyon kişi tehlikede Birleşmiş Milletler gıda ajansları önümüzdeki altı ay içinde 16 Afrika ağırlıklı bölgedeki açlık riskinin artacağını uyardı Sudan Güney Sudan Somali kuzey Nijerya ve Yemen gibi ülkelerde çatışma ve şiddet açlıkta en büyük etken olarak belirlendi El Ninonun etkisiyle 2027 sonuna kadar 49 milyon kişi daha akut gıda güvensizliğine sürüklenebilir ve FAO WFP planı 125 milyon dolar finansman açığıyla karşı karşıya Global Haber kanalına abone ol",
-      "description": "UN'un 16 acil bölgedeki açlık uyarısı, çatışma ve El Nino'nun etkisini vurguluyor. Sizce uluslararası topluluk bu krizi nasıl çözebilir?",
-      "visual_query": "food agencies warning",
+      "index": 4,
+      "title": "Yılın En Yoğun Seyahat Gününde ABD'de Uçuş Gecikmeleri",
+      "narration": "Yılın en yoğun seyahat gününde uçuşlar gecikti ABD genelinde San Francisco ve Austin havalimanlarında şiddetli rüzgarlar uçakların yaklaşık bir saat yerde kalmasına neden oldu Newark Liberty Uluslararası Havalimanından kalkışlar 70 dakikayı aşan gecikmeler yaşarken Floridadaki diğer havalimanları da yoğun yolcu trafiği nedeniyle gecikmelere maruz kaldı TSA Pazar günü 3 milyon yolcunun havalimanlarını geçmesini beklerken haftanın toplamında 17 virgül 6 milyon yolcunun güvenlikten geçmesi öngörülüyor Global Haber kanalına abone ol",
+      "description": "ABD'de yılın en yoğun seyahat günü, şiddetli hava koşulları ve yoğun yolcu trafiği uçuşları geciktirdi. Siz de bu tür gecikmelerle karşılaştınız mı?",
+      "visual_query": "plane delay airport",
       "tags": [
-        "açlık",
-        "gıda güvenliği",
-        "UN",
-        "iklim değişikliği",
-        "insani yardım"
+        "uçuş gecikmesi",
+        "ABD hava durumu",
+        "Thanksgiving seyahati",
+        "TSA yolcu sayısı",
+        "havaalanı trafiği"
       ],
-      "video_path": "output/short_3.mp4",
-      "source_headline": "UN food agencies warn of worsening hunger across 16 global hotspots",
-      "audience_bucket": "daily_life",
-      "hook_style": "direct_change",
-      "source_checked_at": "2026-11-29T16:20:28.778572+00:00",
+      "video_path": "output/short_4.mp4",
+      "source_headline": "Flights delayed across US on one of busiest travel days of the year",
+      "audience_bucket": "transport_cities",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-11-30T00:29:44.579400+00:00",
       "source_modified_at": "",
-      "run_id": "46283295698",
+      "run_id": "46328526810",
       "processing_status": "readback_scope_unavailable"
     }
   ]

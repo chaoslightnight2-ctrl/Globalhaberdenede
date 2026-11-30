@@ -31,7 +31,8 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-11-30T00:29:44.579400+00:00",
       "source_modified_at": "",
-      "run_id": "46328526810"
+      "run_id": "46328526810",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [
@@ -49,6 +50,11 @@
       "index": 3,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: cygnus cargo launch"
+    },
+    {
+      "source": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "stage": "generation",
+      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
   "daily_existing_count": 0
