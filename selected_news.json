@@ -181,7 +181,62 @@
       "audience_bucket": "other",
       "hook_style": "direct_change",
       "generation_mode": "prompt_first_v1",
-      "script": "SDF 18 Ocakta toprakları devlete teslim etti Suriyede SDF 18 Ocakta hükümete toprak ve altyapıyı teslim etti Bu teslimat 2012den beri süren Kürt özerk yönetiminin sona erdiğini gösterdi ABD uzun yıllar SDFyi destekledikten sonra yeni Suriye hükümetiyle iş birliğine yöneldi Global Haber kanalına abone ol"
+      "script": "SDF 18 Ocakta toprakları devlete teslim etti Suriyede SDF 18 Ocakta hükümete toprak ve altyapıyı teslim etti Bu teslimat 2012den beri süren Kürt özerk yönetiminin sona erdiğini gösterdi ABD uzun yıllar SDFyi destekledikten sonra yeni Suriye hükümetiyle iş birliğine yöneldi Global Haber kanalına abone ol",
+      "scheduled_slot": "19:00",
+      "audio_path": "output/voiceover_4.mp3",
+      "background_path": "output/background_4.mp4",
+      "video_path": "output/short_4.mp4",
+      "video_id": "LvK2HPhjZWA",
+      "youtube_url": "https://youtu.be/LvK2HPhjZWA",
+      "publish_at_local": "2026-12-01T19:00:00+03:00",
+      "publish_at_utc": "2026-12-01T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false
+    },
+    {
+      "title": "Hubble'dan NGC 4394 Galaksisinin Yeni Görüntüsü",
+      "summary": "ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point. Read more about what we can learn from this galaxy. Image credit: ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "source": "NASA",
+      "source_name": "",
+      "query": "NASA",
+      "published_at": "2026-11-30T19:16:57+03:00",
+      "fingerprint": "172ffd799b5032c1a9b6c75a762aa70f0eaea773",
+      "direct_source": true,
+      "viral_score": 45.51,
+      "topic_bucket": "technology_science",
+      "resolved_url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "source_headline": "Hubble Studies Galaxy Similar to Milky Way",
+      "source_modified_at": "",
+      "source_checked_at": "2026-11-30T20:25:06.702859+00:00",
+      "article_score": 26,
+      "article_text": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point Read more about what we can learn from this galaxy Image credit: ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      "model_source_context": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point Read more about what we can learn from this galaxy Image credit: ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      "shorts_hook": "NGC 4394 galaksisi Hubble'dan yeni görüntüsüyle göz kamaştırdı",
+      "quality_hook": "NGC 4394 galaksisi Hubble'dan yeni görüntüsüyle göz kamaştırdı",
+      "quality_narration": "NASA ve ESA, 24 Kasım 2026'da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı. Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup, Milky Way'e benzer bir yüzey görünümü sunuyor. Görsel, ESA/Hubble & NASA, E. Peng, D. Thilker ve MAUVE‑HST ekibi tarafından sağlandı.",
+      "quality_cta": "Global Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "NASA ve ESA, 24 Kasım 2026'da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı.",
+        "Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup, Milky Way'e benzer bir yüzey görünümü sunuyor.",
+        "Görsel, ESA/Hubble & NASA, E. Peng, D. Thilker ve MAUVE‑HST ekibi tarafından sağlandı."
+      ],
+      "youtube_description": "NGC 4394'ün Milky Way'e benzer yapısı, galaksi oluşumunu anlamamıza ışık tutuyor. Sizce bu benzerlik evrenin yapısı hakkında ne söyleyebilir?",
+      "visual_query": "galaxy telescope image",
+      "spoken_text": "NGC 4394 galaksisi Hubbledan yeni görüntüsüyle göz kamaştırdı NASA ve ESA 24 Kasım 2026da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup Milky Waye benzer bir yüzey görünümü sunuyor Görsel ESA Hubble NASA E Peng D Thilker ve MAUVE HST ekibi tarafından sağlandı Global Haber kanalına abone ol",
+      "tts_text": "NGC 4394 galaksisi Hubbledan yeni görüntüsüyle göz kamaştırdı. NASA ve ESA 24 Kasım 2026da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı. Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup Milky Waye benzer bir yüzey görünümü sunuyor. Görsel ESA Hubble NASA E Peng D Thilker ve MAUVE HST ekibi tarafından sağlandı. Global Haber kanalına abone ol.",
+      "youtube_tags": [
+        "galaksi",
+        "Hubble",
+        "NGC 4394",
+        "astronomi",
+        "Milky Way"
+      ],
+      "youtube_hashtags": "#shorts #astronomi #uzay",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "generation_mode": "prompt_first_v1",
+      "script": "NGC 4394 galaksisi Hubbledan yeni görüntüsüyle göz kamaştırdı NASA ve ESA 24 Kasım 2026da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup Milky Waye benzer bir yüzey görünümü sunuyor Görsel ESA Hubble NASA E Peng D Thilker ve MAUVE HST ekibi tarafından sağlandı Global Haber kanalına abone ol"
     }
   ]
 }
