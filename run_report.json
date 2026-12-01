@@ -1,66 +1,37 @@
 {
-  "run_id": "46504636783",
-  "generated_at": "2026-11-30T23:18:58.655582+03:00",
-  "target_count": 2,
+  "run_id": "46620117865",
+  "generated_at": "2026-12-01T12:52:23.145892+03:00",
+  "target_count": 1,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
+  "complete": false,
   "videos": [
     {
-      "video_id": "LvK2HPhjZWA",
-      "youtube_url": "https://youtu.be/LvK2HPhjZWA",
-      "publish_at_local": "2026-12-01T19:00:00+03:00",
-      "publish_at_utc": "2026-12-01T16:00:00Z",
+      "video_id": "uBijJST4C-M",
+      "youtube_url": "https://youtu.be/uBijJST4C-M",
+      "publish_at_local": "2026-12-01T23:00:00+03:00",
+      "publish_at_utc": "2026-12-01T20:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
       "index": 4,
-      "title": "Suriye'de SDF, 18 Ocak'ta Özerk Yönetimi Sonlandırdı",
-      "narration": "SDF 18 Ocakta toprakları devlete teslim etti Suriyede SDF 18 Ocakta hükümete toprak ve altyapıyı teslim etti Bu teslimat 2012den beri süren Kürt özerk yönetiminin sona erdiğini gösterdi ABD uzun yıllar SDFyi destekledikten sonra yeni Suriye hükümetiyle iş birliğine yöneldi Global Haber kanalına abone ol",
-      "description": "Suriye'de SDF, 18 Ocak'ta toprakları devlete teslim ederek özerk yönetimi sona erdirdi. Bu gelişme bölgedeki istikrarı nasıl etkiler?",
-      "visual_query": "sdf handing territories",
+      "title": "Thames Water’a 40% Borç Silme ve 10 Milyar £ Yatırım",
+      "narration": "Kreditorler yüzde 40 borç kesintisi ve 10 bn yatırım önerdi Londra ve Valley Water konsorsiyumu Thames Waterın 17 milyar borcunun yüzde 40ını silmeyi ve 10 milyar yeni fon sağlamayı teklif etti Teklif ayrıca 1 virgül 5 milyar tutarında gelecekteki ceza ödemeleri için bir fon ve şirketten temettü alınmamasını da içeriyor Global Haber kanalına abone ol",
+      "description": "Thames Water’ın finansal krizi, kreditorlerin son kurtarma planıyla bir adım daha yaklaşıyor. Sizce bu plan su hizmetlerinin kalitesini artırabilecek mi?",
+      "visual_query": "water company rescue plan",
       "tags": [
-        "Kürt",
-        "Suriye",
-        "SDF",
-        "özerk yönetim",
-        "güvenlik"
+        "Thames Water",
+        "borç yapılandırması",
+        "su hizmetleri",
+        "İngiltere altyapısı",
+        "finansal kurtarma"
       ],
       "video_path": "output/short_4.mp4",
-      "source_headline": "Are Kurdish gains unraveling across the Middle East?",
-      "audience_bucket": "other",
+      "source_headline": "Thames Water's lenders submit last ditch rescue plan",
+      "audience_bucket": "economy_life",
       "hook_style": "direct_change",
-      "source_checked_at": "2026-11-30T20:20:25.688861+00:00",
+      "source_checked_at": "2026-12-01T09:53:30.953030+00:00",
       "source_modified_at": "",
-      "run_id": "46504636783",
-      "processing_status": "readback_scope_unavailable"
-    },
-    {
-      "video_id": "xEXO6_xOyqY",
-      "youtube_url": "https://youtu.be/xEXO6_xOyqY",
-      "publish_at_local": "2026-12-01T21:00:00+03:00",
-      "publish_at_utc": "2026-12-01T18:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 5,
-      "title": "Hubble'dan NGC 4394 Galaksisinin Yeni Görüntüsü",
-      "narration": "NGC 4394 galaksisi Hubbledan yeni görüntüsüyle göz kamaştırdı NASA ve ESA 24 Kasım 2026da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup Milky Waye benzer bir yüzey görünümü sunuyor Görsel ESA Hubble NASA E Peng D Thilker ve MAUVE HST ekibi tarafından sağlandı Global Haber kanalına abone ol",
-      "description": "NGC 4394'ün Milky Way'e benzer yapısı, galaksi oluşumunu anlamamıza ışık tutuyor. Sizce bu benzerlik evrenin yapısı hakkında ne söyleyebilir?",
-      "visual_query": "galaxy telescope image",
-      "tags": [
-        "galaksi",
-        "Hubble",
-        "NGC 4394",
-        "astronomi",
-        "Milky Way"
-      ],
-      "video_path": "output/short_5.mp4",
-      "source_headline": "Hubble Studies Galaxy Similar to Milky Way",
-      "audience_bucket": "technology_science",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-11-30T20:25:06.702859+00:00",
-      "source_modified_at": "",
-      "run_id": "46504636783",
-      "processing_status": "readback_scope_unavailable"
+      "run_id": "46620117865"
     }
   ],
   "errors": [
@@ -80,5 +51,5 @@
       "error": "No described asset matches scene 0: cygnus cargo launch"
     }
   ],
-  "daily_existing_count": 1
+  "daily_existing_count": 2
 }

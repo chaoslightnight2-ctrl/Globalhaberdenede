@@ -7593,6 +7593,28 @@
       "audience_bucket": "technology_science",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Thames Water’a 40% Borç Silme ve 10 Milyar £ Yatırım",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-01T12:37:26+03:00",
+      "fingerprint": "c725098d2ed3b49663e801e332dcb8161e2236d2",
+      "viral_score": 44.57,
+      "scheduled_slot": "23:00",
+      "youtube_url": "https://youtu.be/uBijJST4C-M",
+      "processed_at": "2026-12-01T12:59:50.037564+03:00",
+      "video_id": "uBijJST4C-M",
+      "publish_at_local": "2026-12-01T23:00:00+03:00",
+      "publish_at_utc": "2026-12-01T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "Thames Water's lenders submit last ditch rescue plan",
+      "resolved_url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
