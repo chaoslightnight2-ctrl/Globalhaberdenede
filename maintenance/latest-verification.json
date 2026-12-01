@@ -1,19 +1,19 @@
 {
-  "source_run": "46504636783",
-  "verified_at": "2026-11-30T20:34:36.726227+00:00",
+  "source_run": "46620117865",
+  "verified_at": "2026-12-01T10:00:34.132007+00:00",
   "videos": [
     {
       "index": 4,
-      "video_id": "LvK2HPhjZWA",
-      "youtube_url": "https://youtu.be/LvK2HPhjZWA",
-      "title": "Suriye'de SDF, 18 Ocak'ta Özerk Yönetimi Sonlandırdı",
-      "narration": "SDF 18 Ocakta toprakları devlete teslim etti Suriyede SDF 18 Ocakta hükümete toprak ve altyapıyı teslim etti Bu teslimat 2012den beri süren Kürt özerk yönetiminin sona erdiğini gösterdi ABD uzun yıllar SDFyi destekledikten sonra yeni Suriye hükümetiyle iş birliğine yöneldi Global Haber kanalına abone ol",
-      "publish_at": "2026-12-01T16:00:00Z",
+      "video_id": "uBijJST4C-M",
+      "youtube_url": "https://youtu.be/uBijJST4C-M",
+      "title": "Thames Water’a 40% Borç Silme ve 10 Milyar £ Yatırım",
+      "narration": "Kreditorler yüzde 40 borç kesintisi ve 10 bn yatırım önerdi Londra ve Valley Water konsorsiyumu Thames Waterın 17 milyar borcunun yüzde 40ını silmeyi ve 10 milyar yeni fon sağlamayı teklif etti Teklif ayrıca 1 virgül 5 milyar tutarında gelecekteki ceza ödemeleri için bir fon ve şirketten temettü alınmamasını da içeriyor Global Haber kanalına abone ol",
+      "publish_at": "2026-12-01T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-01T16:00:00Z",
+        "publishAt": "2026-12-01T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,45 +23,17 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 27.566667,
+        "duration": 27.0,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/LvK2HPhjZWA.jpg"
-    },
-    {
-      "index": 5,
-      "video_id": "xEXO6_xOyqY",
-      "youtube_url": "https://youtu.be/xEXO6_xOyqY",
-      "title": "Hubble'dan NGC 4394 Galaksisinin Yeni Görüntüsü",
-      "narration": "NGC 4394 galaksisi Hubbledan yeni görüntüsüyle göz kamaştırdı NASA ve ESA 24 Kasım 2026da NGC 4394 galaksisinin Hubble uzay teleskobu görüntüsünü yayımladı Bu galaksi belirgin bir çubuk ve zarif sarmal kollara sahip olup Milky Waye benzer bir yüzey görünümü sunuyor Görsel ESA Hubble NASA E Peng D Thilker ve MAUVE HST ekibi tarafından sağlandı Global Haber kanalına abone ol",
-      "publish_at": "2026-12-01T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-01T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 33.366667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/xEXO6_xOyqY.jpg"
+      "preview": "maintenance/previews/uBijJST4C-M.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [
     {
@@ -80,7 +52,7 @@
       "error": "No described asset matches scene 0: cygnus cargo launch"
     }
   ],
-  "target_count": 2,
+  "target_count": 1,
   "published_count": 0,
   "accepted_complete": true
 }
