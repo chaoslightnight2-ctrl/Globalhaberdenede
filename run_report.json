@@ -1,38 +1,37 @@
 {
-  "run_id": "46620117865",
-  "generated_at": "2026-12-01T12:52:23.145892+03:00",
-  "target_count": 1,
+  "run_id": "46810789539",
+  "generated_at": "2026-12-02T07:44:37.823657+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
+  "complete": false,
   "videos": [
     {
-      "video_id": "uBijJST4C-M",
-      "youtube_url": "https://youtu.be/uBijJST4C-M",
-      "publish_at_local": "2026-12-01T23:00:00+03:00",
-      "publish_at_utc": "2026-12-01T20:00:00Z",
+      "video_id": "ONpzEfDat5Q",
+      "youtube_url": "https://youtu.be/ONpzEfDat5Q",
+      "publish_at_local": "2026-12-02T19:00:00+03:00",
+      "publish_at_utc": "2026-12-02T16:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
-      "index": 4,
-      "title": "Thames Water’a 40% Borç Silme ve 10 Milyar £ Yatırım",
-      "narration": "Kreditorler yüzde 40 borç kesintisi ve 10 bn yatırım önerdi Londra ve Valley Water konsorsiyumu Thames Waterın 17 milyar borcunun yüzde 40ını silmeyi ve 10 milyar yeni fon sağlamayı teklif etti Teklif ayrıca 1 virgül 5 milyar tutarında gelecekteki ceza ödemeleri için bir fon ve şirketten temettü alınmamasını da içeriyor Global Haber kanalına abone ol",
-      "description": "Thames Water’ın finansal krizi, kreditorlerin son kurtarma planıyla bir adım daha yaklaşıyor. Sizce bu plan su hizmetlerinin kalitesini artırabilecek mi?",
-      "visual_query": "water company rescue plan",
+      "index": 5,
+      "title": "Ventura’da 8,99 inç yağış, 72 yaşındaki adam kayboldu",
+      "narration": "Venturada 8 virgül 99 inç yağış felaketi başladı Ventura Countyde 8 virgül 99 inç yağış alan 72 yaşındaki adam sel sularında kayboldu ve ölü sayılıyor Los Angelesta 29000e yakın kişi elektrik kesintisi yaşarken itfaiye ekipleri Santa Claritada bir adada mahsur kalan iki köpeği ve birkaç kişiyi kurtardı Şehirdeki birçok turistik mekan ve müze Dune Part Three galası nedeniyle bir gün ertelendi ve güvenlik gerekçesiyle kapatıldı Global Haber kanalına abone ol",
+      "description": "Salı günü Ventura’da 8,99 inç yağışla 72 yaşındaki adam selde kayboldu, hâlâ bulunamadı. Sizce yetkililer daha hızlı müdahale etmeli mi?",
+      "visual_query": "storm flooding rescue",
       "tags": [
-        "Thames Water",
-        "borç yapılandırması",
-        "su hizmetleri",
-        "İngiltere altyapısı",
-        "finansal kurtarma"
+        "kaliforniya",
+        "sel",
+        "fırtına",
+        "hava durumu",
+        "acil durum"
       ],
-      "video_path": "output/short_4.mp4",
-      "source_headline": "Thames Water's lenders submit last ditch rescue plan",
+      "video_path": "output/short_5.mp4",
+      "source_headline": "'Gnarly' storm causes flash flooding and rescues across southern California",
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
-      "source_checked_at": "2026-12-01T09:53:30.953030+00:00",
+      "source_checked_at": "2026-12-02T04:53:32.782836+00:00",
       "source_modified_at": "",
-      "run_id": "46620117865",
-      "processing_status": "readback_scope_unavailable"
+      "run_id": "46810789539"
     }
   ],
   "errors": [
@@ -50,7 +49,12 @@
       "index": 3,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: cygnus cargo launch"
+    },
+    {
+      "index": 4,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: undersea cable installation"
     }
   ],
-  "daily_existing_count": 2
+  "daily_existing_count": 0
 }

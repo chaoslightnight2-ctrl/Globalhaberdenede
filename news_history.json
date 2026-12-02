@@ -7616,6 +7616,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Ventura’da 8,99 inç yağış, 72 yaşındaki adam kayboldu",
+      "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-12-02T05:37:27+03:00",
+      "fingerprint": "9fbd8512c573e57d98b7711841b97115814b1bab",
+      "viral_score": 39.58,
+      "scheduled_slot": "19:00",
+      "youtube_url": "https://youtu.be/ONpzEfDat5Q",
+      "processed_at": "2026-12-02T08:09:53.227970+03:00",
+      "video_id": "ONpzEfDat5Q",
+      "publish_at_local": "2026-12-02T19:00:00+03:00",
+      "publish_at_utc": "2026-12-02T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "'Gnarly' storm causes flash flooding and rescues across southern California",
+      "resolved_url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
