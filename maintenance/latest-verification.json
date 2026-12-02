@@ -1,19 +1,19 @@
 {
-  "source_run": "46620117865",
-  "verified_at": "2026-12-01T10:00:34.132007+00:00",
+  "source_run": "46810789539",
+  "verified_at": "2026-12-02T05:30:14.549296+00:00",
   "videos": [
     {
-      "index": 4,
-      "video_id": "uBijJST4C-M",
-      "youtube_url": "https://youtu.be/uBijJST4C-M",
-      "title": "Thames Water’a 40% Borç Silme ve 10 Milyar £ Yatırım",
-      "narration": "Kreditorler yüzde 40 borç kesintisi ve 10 bn yatırım önerdi Londra ve Valley Water konsorsiyumu Thames Waterın 17 milyar borcunun yüzde 40ını silmeyi ve 10 milyar yeni fon sağlamayı teklif etti Teklif ayrıca 1 virgül 5 milyar tutarında gelecekteki ceza ödemeleri için bir fon ve şirketten temettü alınmamasını da içeriyor Global Haber kanalına abone ol",
-      "publish_at": "2026-12-01T20:00:00Z",
+      "index": 5,
+      "video_id": "ONpzEfDat5Q",
+      "youtube_url": "https://youtu.be/ONpzEfDat5Q",
+      "title": "Ventura’da 8,99 inç yağış, 72 yaşındaki adam kayboldu",
+      "narration": "Venturada 8 virgül 99 inç yağış felaketi başladı Ventura Countyde 8 virgül 99 inç yağış alan 72 yaşındaki adam sel sularında kayboldu ve ölü sayılıyor Los Angelesta 29000e yakın kişi elektrik kesintisi yaşarken itfaiye ekipleri Santa Claritada bir adada mahsur kalan iki köpeği ve birkaç kişiyi kurtardı Şehirdeki birçok turistik mekan ve müze Dune Part Three galası nedeniyle bir gün ertelendi ve güvenlik gerekçesiyle kapatıldı Global Haber kanalına abone ol",
+      "publish_at": "2026-12-02T16:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-01T20:00:00Z",
+        "publishAt": "2026-12-02T16:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,17 +23,73 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 27.0,
+        "duration": 36.833333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/uBijJST4C-M.jpg"
+      "preview": "maintenance/previews/ONpzEfDat5Q.jpg"
+    },
+    {
+      "index": 6,
+      "video_id": "2jHd8qrX9xE",
+      "youtube_url": "https://youtu.be/2jHd8qrX9xE",
+      "title": "NASA BridgeRNA: 0.90 doğrulukla uzay sağlığına katkı",
+      "narration": "NASAnın BridgeRNA modeli şimdi herkese açık NASA BridgeRNA modelini Hugging Face platformunda herkese açık olarak yayınladı Model verinin yüzde 70i maskelense bile yüzde 0 virgül 90 korelasyonla gen ifadesini tahmin etti ve daha büyük modelleri geride bıraktı Bu model uzayda astronot sağlığı araştırmalarına ve insan mouse gen karşılaştırmalarına katkı sağlıyor Global Haber kanalına abone ol",
+      "publish_at": "2026-12-02T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-02T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 30.5,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/2jHd8qrX9xE.jpg"
+    },
+    {
+      "index": 7,
+      "video_id": "KuRoK14I-ss",
+      "youtube_url": "https://youtu.be/KuRoK14I-ss",
+      "title": "Wigan’da 18.000 ton çöp için 5 milyon £ temizlik",
+      "narration": "Wiganda 5 milyon luk temizlik operasyonu başladı Wiganın başbakanlık bölgesi sınırındaki arazi 18000 ton yasa dışı atıkla yeni konutların üzerine yükseliyor Bu ay 5 milyon tutarındaki bir operasyonla atık temizlenmeye başlandı ve beş kişi tutuklandı 2013ten beri yasa dışı çöp atma olayları 857000den 1 virgül 26 milyona yükselmiş bu da sorunun büyüklüğünü gösteriyor Global Haber kanalına abone ol",
+      "publish_at": "2026-12-02T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-02T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 32.166667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/KuRoK14I-ss.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 3,
+  "processed_count": 3,
   "complete": false,
   "generation_errors": [
     {
@@ -50,9 +106,14 @@
       "index": 3,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: cygnus cargo launch"
+    },
+    {
+      "index": 4,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: undersea cable installation"
     }
   ],
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": true
 }
