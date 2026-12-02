@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-02T04:53:32.782836+00:00",
       "source_modified_at": "",
+      "run_id": "46810789539",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "2jHd8qrX9xE",
+      "youtube_url": "https://youtu.be/2jHd8qrX9xE",
+      "publish_at_local": "2026-12-02T21:00:00+03:00",
+      "publish_at_utc": "2026-12-02T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 6,
+      "title": "NASA BridgeRNA: 0.90 doğrulukla uzay sağlığına katkı",
+      "narration": "NASAnın BridgeRNA modeli şimdi herkese açık NASA BridgeRNA modelini Hugging Face platformunda herkese açık olarak yayınladı Model verinin yüzde 70i maskelense bile yüzde 0 virgül 90 korelasyonla gen ifadesini tahmin etti ve daha büyük modelleri geride bıraktı Bu model uzayda astronot sağlığı araştırmalarına ve insan mouse gen karşılaştırmalarına katkı sağlıyor Global Haber kanalına abone ol",
+      "description": "NASA, BridgeRNA modelini açık kaynak olarak sundu; 0.90 doğrulukla gen ifadelerini tahmin ediyor. Sizce bu teknoloji uzayda sağlık araştırmalarını nasıl değiştirecek?",
+      "visual_query": "bridge rna model predicting",
+      "tags": [
+        "NASA",
+        "yapay zeka",
+        "biyoinformatik",
+        "uzay sağlığı",
+        "açık kaynak"
+      ],
+      "video_path": "output/short_6.mp4",
+      "source_headline": "NASA Launches Foundation Model to Support Medical Research",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-02T05:09:55.693587+00:00",
+      "source_modified_at": "2026-12-01T15:14:31-05:00",
       "run_id": "46810789539"
     }
   ],
