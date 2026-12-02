@@ -7660,7 +7660,30 @@
       "resolved_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
       "source_modified_at": "2026-12-01T15:14:31-05:00",
       "audience_bucket": "technology_science",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Wigan’da 18.000 ton çöp için 5 milyon £ temizlik",
+      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-12-02T04:19:35+03:00",
+      "fingerprint": "3db74c19ce6b8327900c335426ad2c1cc6985523",
+      "viral_score": 37.5,
+      "scheduled_slot": "23:00",
+      "youtube_url": "https://youtu.be/KuRoK14I-ss",
+      "processed_at": "2026-12-02T08:28:41.121673+03:00",
+      "video_id": "KuRoK14I-ss",
+      "publish_at_local": "2026-12-02T23:00:00+03:00",
+      "publish_at_utc": "2026-12-02T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "Article: published on 2 December 2026",
+      "resolved_url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }

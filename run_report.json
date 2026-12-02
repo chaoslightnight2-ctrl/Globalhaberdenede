@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-02T05:09:55.693587+00:00",
       "source_modified_at": "2026-12-01T15:14:31-05:00",
+      "run_id": "46810789539",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "KuRoK14I-ss",
+      "youtube_url": "https://youtu.be/KuRoK14I-ss",
+      "publish_at_local": "2026-12-02T23:00:00+03:00",
+      "publish_at_utc": "2026-12-02T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 7,
+      "title": "Wigan’da 18.000 ton çöp için 5 milyon £ temizlik",
+      "narration": "Wiganda 5 milyon luk temizlik operasyonu başladı Wiganın başbakanlık bölgesi sınırındaki arazi 18000 ton yasa dışı atıkla yeni konutların üzerine yükseliyor Bu ay 5 milyon tutarındaki bir operasyonla atık temizlenmeye başlandı ve beş kişi tutuklandı 2013ten beri yasa dışı çöp atma olayları 857000den 1 virgül 26 milyona yükselmiş bu da sorunun büyüklüğünü gösteriyor Global Haber kanalına abone ol",
+      "description": "Wigan’da büyük bir yasa dışı çöp yığınına karşı 5 milyon £’luk temizlik başlatıldı. Bu tür müdahaleler çevreyi korumak için yeterli mi?",
+      "visual_query": "waste dump clearing",
+      "tags": [
+        "çöp dökümü",
+        "yasadışı atık",
+        "Wigan",
+        "çevre suçları",
+        "Defra"
+      ],
+      "video_path": "output/short_7.mp4",
+      "source_headline": "Article: published on 2 December 2026",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-02T05:20:58.437014+00:00",
+      "source_modified_at": "",
       "run_id": "46810789539"
     }
   ],
