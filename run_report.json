@@ -59,9 +59,16 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-03T09:12:29.878268+00:00",
       "source_modified_at": "",
-      "run_id": "47072841910"
+      "run_id": "47072841910",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "Tech companies issue urgent call for advanced security over AI threat",
+      "stage": "generation",
+      "error": "Source has no bounded complete lead and update sentences"
+    }
+  ],
   "daily_existing_count": 0
 }
