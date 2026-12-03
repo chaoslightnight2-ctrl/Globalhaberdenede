@@ -90,7 +90,52 @@
       "audience_bucket": "technology_science",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "Nvidia CEO Çine kaçak çip iddiası Senatoda gündemde Nvidia CEO Jensen Huang AI çiplerinin Çine kaçak olarak gittiğini tedarik zinciri karmaşıklığına bağladı Senato üyeleri iki partiden de bu durumu ulusal güvenlik riski olarak eleştirdi Komite Ticaret Sekreteri Howard Lutnickin 17 Aralıkta gelmemesi halinde celp kararı vereceğini duyurdu Global Haber kanalına abone ol"
+      "script": "Nvidia CEO Çine kaçak çip iddiası Senatoda gündemde Nvidia CEO Jensen Huang AI çiplerinin Çine kaçak olarak gittiğini tedarik zinciri karmaşıklığına bağladı Senato üyeleri iki partiden de bu durumu ulusal güvenlik riski olarak eleştirdi Komite Ticaret Sekreteri Howard Lutnickin 17 Aralıkta gelmemesi halinde celp kararı vereceğini duyurdu Global Haber kanalına abone ol",
+      "scheduled_slot": "19:00"
+    },
+    {
+      "title": "En Güçlü El Niño Küresel Sıcaklıkları Zirveye Taşıdı",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "source_name": "BBC",
+      "query": "BBC Science",
+      "published_at": "2026-12-03T21:02:08+03:00",
+      "fingerprint": "3ec8917ecd9cb567f909e89b5b9c4e9db5556370",
+      "direct_source": true,
+      "viral_score": 38.31,
+      "topic_bucket": "climate_energy",
+      "resolved_url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "source_headline": "How is El Niño impacting global weather?",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-03T21:05:33.659114+00:00",
+      "article_score": 27,
+      "article_text": "This video can not be played This year's El Niño climate phenomenon is now the strongest since records began, according to the UN's weather and climate body It will bring more floods, more drought and more extreme heat The naturally occurring warming of the tropical Pacific disrupts weather patterns and drives up temperatures around the world The BBC's climate editor Justin Rowlatt explains what affect that has on a planet already warmed by our burning of fossil fuels Read more: Record-breaking El Niño pushes global temperatures to new heights",
+      "model_source_context": "This video can not be played This year's El Niño climate phenomenon is now the strongest since records began, according to the UN's weather and climate body It will bring more floods, more drought and more extreme heat The naturally occurring warming of the tropical Pacific disrupts weather patterns and drives up temperatures around the world The BBC's climate editor Justin Rowlatt explains what affect that has on a planet already warmed by our burning of fossil fuels Read more: Record-breaking El Niño pushes global temperatures to new heights",
+      "shorts_hook": "Kayıt dışı güçteki El Niño, iklimi sarstı",
+      "quality_hook": "Kayıt dışı güçteki El Niño, iklimi sarstı",
+      "quality_narration": "UN'un iklim kurumu, bu yılki El Niño'nun kayıtların başından beri en güçlü olduğunu belirtti. BBC iklim editörü Justin Rowlatt, fenomenin küresel ölçekte sel, kuraklık ve aşırı sıcaklıklara yol açacağını açıkladı.",
+      "quality_cta": "Global Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "UN'un iklim kurumu, bu yılki El Niño'nun kayıtların başından beri en güçlü olduğunu belirtti.",
+        "BBC iklim editörü Justin Rowlatt, fenomenin küresel ölçekte sel, kuraklık ve aşırı sıcaklıklara yol açacağını açıkladı."
+      ],
+      "youtube_description": "UN, bu yılki El Niño'nun tarih boyunca en güçlü olduğunu duyurdu; BBC editörü, artan sel ve aşırı sıcaklık risklerini vurguladı. Sizce bu durum yerel iklim politikalarını nasıl etkileyecek?",
+      "visual_query": "el nino global warming",
+      "spoken_text": "Kayıt dışı güçteki El Niño iklimi sarstı UNun iklim kurumu bu yılki El Niñonun kayıtların başından beri en güçlü olduğunu belirtti BBC iklim editörü Justin Rowlatt fenomenin küresel ölçekte sel kuraklık ve aşırı sıcaklıklara yol açacağını açıkladı Global Haber kanalına abone ol",
+      "tts_text": "Kayıt dışı güçteki El Niño iklimi sarstı. UNun iklim kurumu bu yılki El Niñonun kayıtların başından beri en güçlü olduğunu belirtti. BBC iklim editörü Justin Rowlatt fenomenin küresel ölçekte sel kuraklık ve aşırı sıcaklıklara yol açacağını açıkladı. Global Haber kanalına abone ol.",
+      "youtube_tags": [
+        "iklim",
+        "El Niño",
+        "küresel ısınma",
+        "sel",
+        "kuraklık"
+      ],
+      "youtube_hashtags": "#shorts #iklimkrizi #hava",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "generation_mode": "prompt_first_v1",
+      "script": "Kayıt dışı güçteki El Niño iklimi sarstı UNun iklim kurumu bu yılki El Niñonun kayıtların başından beri en güçlü olduğunu belirtti BBC iklim editörü Justin Rowlatt fenomenin küresel ölçekte sel kuraklık ve aşırı sıcaklıklara yol açacağını açıkladı Global Haber kanalına abone ol"
     }
   ]
 }
