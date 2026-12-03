@@ -1,12 +1,39 @@
 {
-  "run_id": "46927632594",
-  "generated_at": "2026-12-02T19:40:21.684782+03:00",
-  "target_count": 0,
+  "run_id": "47072841910",
+  "generated_at": "2026-12-03T12:07:54.292174+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
-  "videos": [],
+  "complete": false,
+  "videos": [
+    {
+      "video_id": "TnAZbKdVAIQ",
+      "youtube_url": "https://youtu.be/TnAZbKdVAIQ",
+      "publish_at_local": "2026-12-03T19:00:00+03:00",
+      "publish_at_utc": "2026-12-03T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "Libya’da Afrika‑Türkiye Zirvesi 8‑9 Aralık’ta Tripoli’de",
+      "narration": "Libyada Afrika Türkiye Zirvesi planlandığı gibi gerçekleşecek Libya Cumhurbaşkanlığı Konseyi Başkanı Mohammad Menfi Afrika Türkiye Ortaklık Zirvesinin 8 9 Aralıkta Tripolide planlandığı gibi gerçekleşeceğini duyurdu Cumhurbaşkanı Recep Tayyip Erdoğan 15 yılda ilk kez Libyayı ziyaret edecek ve zirveye katılacak Global Haber kanalına abone ol",
+      "description": "Libya’da düzenlenecek Afrika‑Türkiye Zirvesi, ülkenin birliğine işaret ediyor. Sizce bu toplantı bölgedeki istikrarı artırabilir mi?",
+      "visual_query": "summit meeting tripoli",
+      "tags": [
+        "Libya",
+        "AfrikaTürkiye Zirvesi",
+        "Tripoli",
+        "Erdogan",
+        "Libya birliği"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "International efforts intensify to revive stalled Libya talks",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-03T09:08:10.757604+00:00",
+      "source_modified_at": "",
+      "run_id": "47072841910"
+    }
+  ],
   "errors": [],
-  "daily_existing_count": 3,
-  "daily_target_satisfied": true
+  "daily_existing_count": 0
 }

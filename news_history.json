@@ -7685,6 +7685,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Libya’da Afrika‑Türkiye Zirvesi 8‑9 Aralık’ta Tripoli’de",
+      "summary": "Both of Libya's rival administrations are strengthening ties with Turkey as all sides hope to benefit from the Mediterranean deal that the EU opposes. Is this the beginning of the end of Libya's split governments?",
+      "url": "https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-world-4025-rdf",
+      "source": "DW World",
+      "published_at": "2026-12-02T13:55:00+03:00",
+      "fingerprint": "70f18ed858401b929c019579d3204017012cdd20",
+      "viral_score": 9.45,
+      "scheduled_slot": "19:00",
+      "youtube_url": "https://youtu.be/TnAZbKdVAIQ",
+      "processed_at": "2026-12-03T12:12:26.972951+03:00",
+      "video_id": "TnAZbKdVAIQ",
+      "publish_at_local": "2026-12-03T19:00:00+03:00",
+      "publish_at_utc": "2026-12-03T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "International efforts intensify to revive stalled Libya talks",
+      "resolved_url": "https://www.dw.com/en/international-efforts-to-revive-libya-talks-and-reunification/a-80108729?maca=en-rss-en-world-4025-rdf",
+      "source_modified_at": "",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question"
     }
   ]
 }
