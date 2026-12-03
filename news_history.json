@@ -7706,7 +7706,30 @@
       "resolved_url": "https://www.dw.com/en/international-efforts-to-revive-libya-talks-and-reunification/a-80108729?maca=en-rss-en-world-4025-rdf",
       "source_modified_at": "",
       "audience_bucket": "other",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Altın Satışında Fiyat Farkları ve Düzenleme Çağrısı",
+      "summary": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
+      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-03T09:24:57+03:00",
+      "fingerprint": "38416b053d10f60649ad352b02b1aeeeff9c7075",
+      "viral_score": 45.65,
+      "scheduled_slot": "21:00",
+      "youtube_url": "https://youtu.be/-Jkwt-r7axU",
+      "processed_at": "2026-12-03T12:17:07.024782+03:00",
+      "video_id": "-Jkwt-r7axU",
+      "publish_at_local": "2026-12-03T21:00:00+03:00",
+      "publish_at_utc": "2026-12-03T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "source_headline": "The risks of selling your gold in 'Wild West' market",
+      "resolved_url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }

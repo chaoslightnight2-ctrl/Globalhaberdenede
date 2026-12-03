@@ -31,6 +31,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-03T09:08:10.757604+00:00",
       "source_modified_at": "",
+      "run_id": "47072841910",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "-Jkwt-r7axU",
+      "youtube_url": "https://youtu.be/-Jkwt-r7axU",
+      "publish_at_local": "2026-12-03T21:00:00+03:00",
+      "publish_at_utc": "2026-12-03T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "Altın Satışında Fiyat Farkları ve Düzenleme Çağrısı",
+      "narration": "Altın satarken fiyat farkları sizi şaşırtabilir Wiltshire Trading Standards araştırması aynı altın için 1100 ile 1900 arasında fiyat teklifleri alındığını ortaya koydu BBC testi aynı şirketle üç gün içinde yapılan iki değerleme arasında yaklaşık 400 fark buldu Altın alıcıları Jon White sektördeki denetimin eksik olduğunu ve tüketicilerin Vahşi Batı gibi bir ortamda risk altında olduğunu belirtti Global Haber kanalına abone ol",
+      "description": "İngiltere'de altın alıcıları aynı ürün için 1.100 £‑1.900 £ arasında teklif veriyor, BBC testinde 400 £ fark tespit edildi. Siz de değerli takılarınızı satmadan önce araştırma yapar mısınız?",
+      "visual_query": "gold buyer evaluating",
+      "tags": [
+        "altın satışı",
+        "fiyat farkı",
+        "tüketici koruması",
+        "ekonomik risk",
+        "düzenleme"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "The risks of selling your gold in 'Wild West' market",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-03T09:12:29.878268+00:00",
+      "source_modified_at": "",
       "run_id": "47072841910"
     }
   ],
