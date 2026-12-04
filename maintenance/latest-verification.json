@@ -1,6 +1,6 @@
 {
-  "source_run": "47201324582",
-  "verified_at": "2026-12-03T21:10:08.275163+00:00",
+  "source_run": "47288248668",
+  "verified_at": "2026-12-04T07:21:03.642380+00:00",
   "videos": [],
   "errors": [],
   "accepted_count": 0,
@@ -13,22 +13,12 @@
       "error": "No described asset matches scene 0: orion capsule reentry"
     },
     {
-      "index": 2,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: nvidia ceo testimony"
-    },
-    {
-      "index": 3,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: el nino global warming"
-    },
-    {
-      "source": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "source": "Nvidia Huang, Çin'e kaçak çip iddiasını Senato'da savundu",
       "stage": "generation",
-      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
+      "error": "Source has no bounded complete lead and update sentences"
     }
   ],
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
