@@ -1,6 +1,6 @@
 {
-  "run_id": "49939086147",
-  "generated_at": "2026-12-17T03:13:24.550905+03:00",
+  "run_id": "49953207075",
+  "generated_at": "2026-12-17T04:45:05.456345+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
@@ -8,14 +8,9 @@
   "videos": [],
   "errors": [
     {
-      "index": 1,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: orion capsule reentry"
-    },
-    {
-      "source": "Nvidia Huang, Çin'e kaçak çip iddiasını Senato'da savundu",
+      "source": "Orion Isı Kalkanı 5.500°F Sıcaklıkta Test Edildi",
       "stage": "generation",
-      "error": "Source has no bounded complete lead and update sentences"
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
     }
   ],
   "daily_existing_count": 0
