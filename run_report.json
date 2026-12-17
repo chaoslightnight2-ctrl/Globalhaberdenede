@@ -1,6 +1,6 @@
 {
-  "run_id": "49953207075",
-  "generated_at": "2026-12-17T04:45:05.456345+03:00",
+  "run_id": "50075362520",
+  "generated_at": "2026-12-17T17:26:42.741297+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
@@ -8,9 +8,14 @@
   "videos": [],
   "errors": [
     {
-      "source": "Orion Isı Kalkanı 5.500°F Sıcaklıkta Test Edildi",
+      "index": 1,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: orion capsule reentry"
+    },
+    {
+      "source": "Nvidia Huang, Çin'e kaçak çip iddiasını Senato'da savundu",
       "stage": "generation",
-      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
+      "error": "Source has no bounded complete lead and update sentences"
     }
   ],
   "daily_existing_count": 0
