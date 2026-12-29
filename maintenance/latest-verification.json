@@ -1,6 +1,6 @@
 {
-  "source_run": "52429199781",
-  "verified_at": "2026-12-29T01:59:35.289840+00:00",
+  "source_run": "52441826300",
+  "verified_at": "2026-12-29T03:34:51.426641+00:00",
   "videos": [],
   "errors": [],
   "accepted_count": 0,
@@ -18,6 +18,7 @@
       "error": "Source has no bounded complete lead and update sentences"
     }
   ],
+  "public_listing_error": "HTTPError",
   "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
